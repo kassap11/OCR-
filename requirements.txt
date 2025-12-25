@@ -1,0 +1,7 @@
+streamlit
+opencv-python
+google-cloud-vision
+numpy
+openai
+pandas
+Pillow
